@@ -29,3 +29,5 @@ st.write("Explore these projects with Streamlit as the source.")
 st.link_button("Saltline Games", "https://saltline.games/?utm_source=streamlit")
 st.link_button("Kawaiemoji", "https://kawaiemoji.com/en?utm_source=streamlit")
 st.link_button("ViGen", "https://vigen.app/?utm_source=streamlit")
+
+st.link_button("Play Block Breakers", "https://playblockbreakers.com/?utm_source=streamlit")
