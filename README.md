@@ -1,4 +1,4 @@
-# 🎈 Blank app template
+# UTM Link Builder (Streamlit)
 
 A simple Streamlit app template for you to modify!
 
