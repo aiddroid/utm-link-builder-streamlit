@@ -2,6 +2,8 @@
 
 A simple Streamlit app template for you to modify!
 
+This app builds UTM-tagged URLs. Example destination: [Play Block Breakers](https://playblockbreakers.com/?utm_source=github&utm_medium=referral).
+
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
 
 ### How to run it on your own machine
